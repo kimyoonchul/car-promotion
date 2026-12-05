@@ -48,6 +48,52 @@
             "total": 10,
             "remaining": 0
           }
+        ],
+        "2027-01-13": [
+          {
+            "turnSequence": "58592",
+            "start": "09:00",
+            "end": "10:00",
+            "total": 10,
+            "remaining": 10
+          },
+          {
+            "turnSequence": "58593",
+            "start": "09:40",
+            "end": "10:40",
+            "total": 10,
+            "remaining": 10
+          },
+          {
+            "turnSequence": "58594",
+            "start": "10:20",
+            "end": "11:20",
+            "total": 10,
+            "remaining": 10
+          }
+        ],
+        "2027-01-27": [
+          {
+            "turnSequence": "58864",
+            "start": "09:00",
+            "end": "10:00",
+            "total": 10,
+            "remaining": 10
+          },
+          {
+            "turnSequence": "58865",
+            "start": "09:40",
+            "end": "10:40",
+            "total": 10,
+            "remaining": 10
+          },
+          {
+            "turnSequence": "58866",
+            "start": "10:20",
+            "end": "11:20",
+            "total": 10,
+            "remaining": 10
+          }
         ]
       }
     }
