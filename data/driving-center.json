@@ -3,15 +3,6 @@
     "1023": {
       "name": "Owners Track Day",
       "snapshot": {
-        "2026-12-09": [
-          {
-            "turnSequence": "58266",
-            "start": "10:20",
-            "end": "11:20",
-            "total": 10,
-            "remaining": 0
-          }
-        ],
         "2026-12-23": [
           {
             "turnSequence": "57246",
