@@ -489,6 +489,11 @@
       "firstSeen": "2026-12-02 01:27:53",
       "dealer": "코오롱모터스",
       "title": "BMW 12월 금융 프로모션"
+    },
+    "https://www.bmwhandok.co.kr/promotions/50fcf97e-e5e7-4c54-b0e1-3dfe7c42429b#winter-campaign-2026-@2026.12.15": {
+      "firstSeen": "2026-12-16 04:45:40",
+      "dealer": "한독모터스",
+      "title": "WINTER CAMPAIGN 2026."
     }
   },
   "extracts": {
@@ -1172,6 +1177,26 @@
       ],
       "summary": "코오롱 모터스 BMW 12월 프로모션으로 BMW i 소울메이트, BMW i Re:Drive, 전기차 충전 혜택, BMW Excellence Club 3.0, BMW M 특별 프로모션 등 다양한 멤버십·전기차 혜택을 제공하며, 삼성카드 다이렉트 오토 할부를 통해 최대 60개월 연 4.8% 할부금리와 선수금 1.0% 캐시백 혜택을 제공한다.",
       "isServiceCampaign": false
+    },
+    "https://www.bmwhandok.co.kr/promotions/50fcf97e-e5e7-4c54-b0e1-3dfe7c42429b#winter-campaign-2026-@2026.12.15": {
+      "v": 2,
+      "period": "2026.12.14 ~ 2027.01.15 (5주간)",
+      "discounts": [
+        "겨울철 관련 부품 수리비: 10% 할인",
+        "초미세먼지필터: 30% 할인",
+        "패드 & 디스크 동시 교환 시: 30% 할인",
+        "소모품 교체 시(배터리 포함, 공임 포함, 오일류도 포함): 20~30% 할인 (소모품 3가지 교환 시 30% 할인)",
+        "카 악세서리 전 품목 & 라이프스타일 전 품목: 20% 할인",
+        "컴플리트 휠 & 타이어: 25% 할인",
+        "악세서리 매트: 25% 할인",
+        "M Performance Parts: 25% 할인"
+      ],
+      "freebies": [
+        "할인 전 30만 원 이상 수리 시 BMW 레디백 증정",
+        "BMW Plus App으로 한독 모터스 선호 서비스 센터 인증 시 무상 점검 제공"
+      ],
+      "summary": "한독모터스 전 서비스 센터에서 전 고객을 대상으로 겨울철 부품 수리비, 소모품 교체, 악세서리·라이프스타일 용품 등에 대해 10~30% 할인을 제공하며, 30만 원 이상 수리 시 BMW 레디백을 증정하고 앱 인증 시 무상 점검을 제공하는 HD(한독) 전용 윈터 캠페인.",
+      "isServiceCampaign": true
     }
   }
 }
