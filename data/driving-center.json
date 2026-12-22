@@ -5,13 +5,6 @@
       "snapshot": {
         "2026-12-23": [
           {
-            "turnSequence": "57246",
-            "start": "09:00",
-            "end": "10:00",
-            "total": 10,
-            "remaining": 0
-          },
-          {
             "turnSequence": "57247",
             "start": "09:40",
             "end": "10:40",
